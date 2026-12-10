@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidade e Exclusão de Dados — TrilhaPassei</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #000000;
+      --surface: #0f1115;
+      --border: #1f242d;
+      --text: #f3f4f6;
+      --muted: #9ca3af;
+      --accent: #22c55e;
+      --danger: #ef4444;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 36px 20px 64px;
+    }
+    h1 { font-size: 1.9rem; margin-bottom: 6px; }
+    h2 {
+      font-size: 1.25rem;
+      margin-top: 32px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+      color: var(--accent);
+    }
+    p, li { color: var(--text); }
+    .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 24px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 20px;
+      margin: 18px 0;
+    }
+    .danger-card {
+      border-color: var(--danger);
+    }
+    a { color: var(--accent); }
+    code {
+      background: #181c24;
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.92em;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Política de Privacidade — TrilhaPassei</h1>
+    <p class="meta">
+      Aplicativo: <strong>TrilhaPassei</strong> (<code>com.trilhapassei.app</code>)<br />
+      Última atualização: 10 de dezembro de 2026
+    </p>
+
+    <div class="card">
+      Esta Política de Privacidade explica como o aplicativo <strong>TrilhaPassei</strong> coleta, utiliza, armazena e exclui dados pessoais, em conformidade com a Lei Geral de Proteção de Dados (LGPD — Lei nº 13.709/2018) e as diretrizes da Google Play Store.
+    </div>
+
+    <h2>1. Dados que coletamos</h2>
+    <ul>
+      <li><strong>Dados de conta (opcionais):</strong> nome e endereço de e-mail informados voluntariamente caso o usuário crie uma conta para sincronizar seu progresso na nuvem. O uso básico offline não exige cadastro.</li>
+      <li><strong>Dados de desempenho nos estudos:</strong> questões respondidas, alternativas marcadas, tempo de resposta, estatísticas por disciplina, ofensiva diária e editais personalizados gerados pelo usuário.</li>
+      <li><strong>Conteúdo enviado para o Fatiador de Editais:</strong> arquivos PDF ou trechos de texto de editais enviados voluntariamente pelo usuário para extração de tópicos via inteligência artificial. Os arquivos enviados não são armazenados permanentemente após a extração dos tópicos.</li>
+    </ul>
+
+    <h2>2. Como utilizamos seus dados</h2>
+    <ul>
+      <li>Sincronizar seu histórico de questões e estatísticas entre dispositivos via Supabase (com criptografia em trânsito via HTTPS/TLS).</li>
+      <li>Calcular métricas pedagógicas (Termômetro de Aprovação, gargalos por disciplina e missões diárias).</li>
+      <li>Gerar explicações pedagógicas e o Raio-X 80/20 de editais por meio da API Google Gemini.</li>
+      <li>Enviar notificações locais agendadas no próprio aparelho (Modo Questão Relâmpago), exclusivamente quando ativadas pelo usuário.</li>
+    </ul>
+    <p><strong>Não vendemos dados pessoais</strong> e <strong>não exibimos anúncios de terceiros</strong> baseados em rastreamento comportamental.</p>
+
+    <h2>3. Compartilhamento com provedores de infraestrutura</h2>
+    <ul>
+      <li><strong>Supabase Inc.:</strong> autenticação de usuários, banco de dados na nuvem e execução de Edge Functions.</li>
+      <li><strong>Google LLC (Gemini API):</strong> processamento sob demanda de enunciados de questões e conteúdo programático de editais enviados pelo usuário.</li>
+    </ul>
+
+    <h2>4. Armazenamento local e segurança</h2>
+    <p>Os tokens de autenticação são armazenados de forma criptografada no aparelho via Keystore/SecureStore. O banco de questões e histórico offline fica salvo localmente em SQLite para permitir estudo sem conexão à internet.</p>
+
+    <h2 id="exclusao">5. Exclusão de Conta e Dados Pessoais</h2>
+    <div class="card danger-card">
+      <p><strong>Como excluir sua conta diretamente no aplicativo (imediato):</strong></p>
+      <ol>
+        <li>Abra o aplicativo <strong>TrilhaPassei</strong> e acesse a aba <strong>Perfil</strong>.</li>
+        <li>Toque em <strong>Excluir minha conta e dados</strong>.</li>
+        <li>Confirme a exclusão no aviso exibido na tela.</li>
+      </ol>
+      <p><strong>Caso já tenha desinstalado o aplicativo:</strong></p>
+      <p>Envie um e-mail para <a href="mailto:JESMIELCRUZ2019@GMAIL.COM?subject=Exclus%C3%A3o%20de%20Conta%20-%20TrilhaPassei">JESMIELCRUZ2019@GMAIL.COM</a> usando o mesmo endereço cadastrado no app, com o assunto <em>"Exclusão de Conta - TrilhaPassei"</em>. A exclusão será concluída em até 7 dias úteis.</p>
+      <p><strong>O que é excluído permanentemente:</strong> credenciais de acesso (e-mail e nome), perfil, histórico de respostas sincronizadas e editais personalizados vinculados à sua conta. Nenhum dado pessoal identificável é retido após a exclusão.</p>
+    </div>
+
+    <h2>6. Direitos do titular e contato</h2>
+    <p>Nos termos da LGPD, você pode solicitar confirmação de tratamento, acesso, correção ou eliminação de seus dados pessoais a qualquer momento pelo e-mail: <a href="mailto:JESMIELCRUZ2019@GMAIL.COM">JESMIELCRUZ2019@GMAIL.COM</a>.</p>
+  </main>
+</body>
+</html>
